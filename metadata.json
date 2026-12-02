@@ -1,0 +1,6 @@
+{
+  "name": "UjianKu",
+  "description": "Aplikasi browser ujian siswa berbasis scan QR dan barcode dengan kunci layar otomatis, unlock screen PIN pengawas, dan penyimpanan lokal perangkat.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

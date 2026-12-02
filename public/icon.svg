@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="112" fill="#0F172A"/>
+  <rect x="44" y="44" width="424" height="424" rx="84" fill="#1D4ED8"/>
+  <!-- QR Scanner Corner Brackets -->
+  <path d="M132 192V148C132 139.163 139.163 132 148 132H192" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round" fill="none"/>
+  <path d="M380 192V148C380 139.163 372.837 132 364 132H320" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round" fill="none"/>
+  <path d="M132 320V364C132 372.837 139.163 380 148 380H192" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round" fill="none"/>
+  <path d="M380 320V364C380 372.837 372.837 380 364 380H320" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round" fill="none"/>
+  <!-- Shield Lock Center -->
+  <path d="M256 178L318 204V256C318 296 291 329 256 342C221 329 194 296 194 256V204L256 178Z" fill="#FFFFFF"/>
+  <rect x="236" y="248" width="40" height="36" rx="8" fill="#1D4ED8"/>
+  <path d="M244 248V236C244 229.373 249.373 224 256 224C262.627 224 268 229.373 268 236V248" stroke="#1D4ED8" stroke-width="10" stroke-linecap="round" fill="none"/>
+</svg>
